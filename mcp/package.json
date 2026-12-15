@@ -45,7 +45,7 @@
     "@zerodev/ecdsa-validator": "^5.4.9",
     "@zerodev/permissions": "^5.6.5",
     "@zerodev/sdk": "^5.5.10",
-    "algosdk": "^3.7.0",
+    "algosdk": "^3.9.0",
     "express": "^5.3.0",
     "pg": "^8.23.1",
     "uuid": "^14.0.1",
