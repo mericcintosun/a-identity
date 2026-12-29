@@ -32,7 +32,7 @@
     "@circle-fin/x402-batching": "^4.0.0",
     "@modelcontextprotocol/sdk": "^1.32.3",
     "@stellar/stellar-sdk": "^17.5.0",
-    "@x402/core": "^2.31.0",
+    "@x402/core": "^2.35.0",
     "@x402/evm": "^2.34.0",
     "algosdk": "^3.7.0",
     "express": "^5.3.0",
